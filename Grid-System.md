@@ -26,12 +26,17 @@ Bootstrap’s grid system uses a series of containers, rows, and columns to layo
 * Large ≥992px (.col-lg-)
 * Extra large ≥1200px (.col-xl-)
 
-## Layout Coloumns
+## Auto Layout Coloumns
 * Equal Width
 * One Column Width
 * Variable Width
 * Equal Width Multi Row
+
+## Responsive Classes
 * All Breakpoints
 * Stacked to horizontal
 * Mix and Match
-* 
+
+## Alignment
+* Vertical Alignment
+* Horizontal Alignment
