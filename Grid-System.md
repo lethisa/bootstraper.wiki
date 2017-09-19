@@ -12,3 +12,18 @@ Bootstrap’s grid system uses a series of containers, rows, and columns to layo
 * Rows are horizontal groups of columns that ensure your columns are lined up properly. We use the negative margin method on .row to ensure all your content is aligned properly down the left side.
 * Content should be placed within columns, and only columns may be immediate children of rows.
 * Thanks to flexbox, grid columns without a set width will automatically layout with equal widths. For example, four instances of .col-sm will each automatically be 25% wide for small breakpoints.
+* Column classes indicate the number of columns you’d like to use out of the possible 12 per row. So, if you want three equal-width columns, you can use .col-sm-4.
+* Column widths are set in percentages, so they’re always fluid and sized relative to their parent element.
+* Columns have horizontal padding to create the gutters between individual columns, however, you can remove the margin from rows and padding from columns with .no-gutters on the .row.
+* There are five grid tiers, one for each responsive breakpoint: all breakpoints (extra small), small, medium, large, and extra large.
+* Grid tiers are based on minimum widths, meaning they apply to that one tier and all those above it (e.g., .col-sm-4 applies to small, medium, large, and extra large devices).
+* You can use predefined grid classes or Sass mixins for more semantic markup.
+
+## Media Queries
+* Extra small <576px (col-xs- )
+* Small ≥576px (.col-sm- )
+* Medium ≥768px (.col-md-)
+* Large ≥992px (.col-lg-)
+* Extra large ≥1200px (.col-xl-)
+
+
