@@ -37,3 +37,4 @@ Bootstrap’s grid system uses a series of containers, rows, and columns to layo
 * Containers provide a means to center your site’s contents. Use .container for fixed width or .container-fluid for full width.
 * Rows are horizontal groups of columns that ensure your columns are lined up properly. We use the negative margin method on .row to ensure all your content is aligned properly down the left side.
 * Content should be placed within columns, and only columns may be immediate children of rows.
+* Thanks to flexbox, grid columns without a set width will automatically layout with equal widths. For example, four instances of .col-sm will each automatically be 25% wide for small breakpoints.
