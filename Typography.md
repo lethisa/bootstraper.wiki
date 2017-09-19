@@ -2,6 +2,16 @@
 Bootstrap uses Helvetica Neue, Helvetica, Arial, and sans-serif in its default font stack. Using typography feature of Bootstrap you can create headings, paragraphs, lists and other inline elements. Let see learn each one of these in
 the following sections.
 
+## Global settings
+Bootstrap sets basic global display, typography, and link styles. Specifically, we:
+* Use a native font stack that selects the best font-family for each OS and device.
+* For a more inclusive and accessible type scale, we assume the browser default root font-size (typically 16px) so visitors can customize their browser defaults as needed.
+* Use the $font-family-base, $font-size-base, and $line-height-base attributes as our typographic base applied to the `<body>`.
+* Set the global link color via $link-color and apply link underlines only on :hover.
+* Use $body-bg to set a background-color on the <body> (#fff by default).
+
+These styles can be found within _reboot.scss, and the global variables are defined in _variables.scss.
+
 ## Headings
 All HTML headings (h1 to h6) are styled in Bootstrap
 
