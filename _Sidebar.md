@@ -1,1 +1,1 @@
-Content should be placed within columns, and only columns may be immediate children of rows.
+Lethisa Putri
