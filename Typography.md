@@ -12,6 +12,8 @@ Bootstrap sets basic global display, typography, and link styles. Specifically, 
 
 These styles can be found within _reboot.scss, and the global variables are defined in _variables.scss.
 
+
+
 ## Headings
 All HTML headings (h1 to h6) are styled in Bootstrap
 
@@ -31,5 +33,19 @@ HTML's default emphasis tags such as <small>, sets text at 85% the size of the p
 ## Inline text elements
 Styling for common inline HTML5 elements.
 
----------------
+## Text Style
+Easily realign text to components with text alignment classes.
+* text alignment (justify, left, rifht, center, card block) 
+* text transform
+* font weight and italics
+
+## Abbreviations
+Stylized implementation of HTML’s `<abbr>` element for abbreviations and acronyms to show the expanded version on hover. Abbreviations have a default underline from Normalize.css and gain a help cursor to provide additional context on hover and to users of assistive technologies.
+Add `.initialism` to an abbreviation for a slightly smaller font-size.
+
+## Blockquotes
+For quoting blocks of content from another source within your document. Wrap `<blockquote class="blockquote">` around any HTML as the quote.
+
+## Addresses
+Using `<address>` tag you can display the contact information on your web page. Since the `<address>` defaults to display: block; you’ll need to use tags to add line breaks to the enclosed address text.
 
