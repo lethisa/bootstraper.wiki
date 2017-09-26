@@ -31,3 +31,15 @@ Do more with buttons. Control button states or create groups of buttons for more
 ## Toggle states
 Add data-toggle="button" to toggle a button’s active state. If you’re pre-toggling a button, you must manually add the `.active` class and aria-pressed="true" to the <button>.
 
+# Button group
+Group a series of buttons together on a single line with the button group. Add on optional JavaScript radio and checkbox style behavior with our buttons plugin.
+
+## Button toolbar
+Combine sets of button groups into button toolbars for more complex components. Use utility classes as needed to space out groups, buttons, and more.
+
+## Sizing
+Instead of applying button sizing classes to every button in a group, just add `.btn-group-*` to each `.btn-group`, including each one when nesting multiple groups.
+
+## Nesting
+Place a .btn-group within another `.btn-group` when you want dropdown menus mixed with a series of buttons.
+
