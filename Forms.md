@@ -90,3 +90,16 @@ Generally speaking, you’ll want to use a particular state for specific types o
 * Warning works well for input values that are in progress, like password strength, or soft validation before a user attempts to submit a form.
 * And lastly, success is ideal for situations when you have per-field validation throughout a form and want to encourage a user through the rest of the fields.
 
+# Custom forms
+For even more customization and cross browser consistency, use our completely custom form elements to replace the browser defaults. They’re built on top of semantic and accessible markup, so they’re solid replacements for any default form control.
+
+## Checkboxes and radios
+Each checkbox and radio is wrapped in a <label> for three reasons:
+* It provides a larger hit areas for checking the control.
+* It provides a helpful and semantic wrapper to help us replace the default `<input>`s.
+* It triggers the state of the `<input>` automatically, meaning no JavaScript is required.
+We hide the default `<input>` with opacity and use the `.custom-control-indicator` to build a new custom form indicator in its place. Unfortunately we can’t build a custom one from just the `<input>` because CSS’s content doesn’t work on that element.
+
+We use the sibling selector (~) for all our <input> states—like :checked—to properly style our custom form indicator. When combined with the `.custom-control-description` class, we can also style the text for each item based on the `<input>`’s state.
+
+In the checked states, we use base64 embedded SVG icons from Open Iconic. This provides us the best control for styling and positioning across browsers and devices.
